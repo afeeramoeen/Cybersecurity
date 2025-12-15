@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cybersecurity Awareness</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #38bdf8;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #38bdf8;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #0ea5e9;
+        }
+
+        footer {
+            background-color: #020617;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cybersecurity Awareness</h1>
+    <p>Protect Your Digital Life</p>
+</header>
+
+<section>
+    <h2>What is Cybersecurity?</h2>
+    <p>
+        Cybersecurity is the practice of protecting systems, networks,
+        and data from digital attacks.
+    </p>
+</section>
+
+<section>
+    <h2>Common Cyber Threats</h2>
+    <ul>
+        <li>Malware</li>
+        <li>Phishing</li>
+        <li>Hacking</li>
+        <li>Data Theft</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Cyber Safety Tip</h2>
+    <button onclick="showTip()">Click for Tip</button>
+    <p id="tip"></p>
+</section>
+
+<footer>
+    <p>© 2025 Cybersecurity Website</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function showTip() {
+        document.getElementById("tip").innerHTML =
+            "Always use strong passwords and never share them with anyone!";
+    }
+</script>
+
+</body>
+</html>
+    
